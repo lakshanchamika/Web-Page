@@ -1,0 +1,57 @@
+body {
+	font-family: "Times New Roman", Times, serif;
+	margin: none;
+}
+
+.head-nav{
+	height: 50px;
+	width: 100%;
+	margin-top: 25px;
+	background-color: black;
+	padding:5px;
+}
+
+.head-nav a {
+	display: inline-flex;
+	height: 100%;
+	font-size:30px;
+	color: gray;
+	border:3px solid black;
+	
+}
+.head-nav a:hover {
+	border: 3px solid blue;
+	color: white;
+	background-color:blue;
+}
+
+.head-nav a.active {
+	border: 3px solid red;
+	background-color:red;
+	color: white;
+}
+
+h1, h2, h3, p {
+	color: red;
+	text-align:justify;
+}
+
+
+.p-01 {
+	color: black;
+}
+
+.galary-id {
+	margin:5px;
+}
+
+.img-class {
+	margin:20px;
+	width:450px;
+	height:450px;
+	border:3px solid red;
+}
+
+.about-section {
+	margin:20px;
+	border:3px solid red;
